@@ -2,9 +2,12 @@
 
 **Ximra** is an AI model and assistant designed to help users explore words and generate creative stories. Unlike some AI tools, Ximra **does not perform math or complex calculations**, but it excels at giving users the **noun or adverb meaning of a word** and crafting **fun and imaginative stories**.
 
+## Features<img width="1363" height="157" alt="Screenshot 2026-01-30 191914" src="https://github.com/user-attachments/assets/224a430b-359e-4793-9b01-320424d81a7e" />
+
 ---
 
-## Features
+
+
 
 - **Story Generation**  
   Users can create stories by typing /story "Your prompt here" or /write "Your prompt here".  
